@@ -8,7 +8,7 @@
 -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=500&color=2D9C7A&center=true&vCenter=true&width=600&lines=Patel+Bros+Tech;Your+Hosting%2C+Our+Responsibility;Full-Stack+Developer;E-commerce+Expert;Landing+Page+Specialist" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=500&color=2D9C7A&center=true&vCenter=true&width=600&lines=Patel+Bros+Tech;Your+Hosting%2C+Our+Responsibility;Full-Stack+Developer;8%2B+Projects+Delivered" alt="Typing SVG" />
 </h1>
 
 <div align="center">
@@ -17,27 +17,235 @@
 
 ---
 
-## 🏢 About Us
+## 🚀 Our Live Projects (Click Any Card to Visit)
 
-<table>
+<div align="center">
+  
+### 🌟 Featured Projects
+
+<table align="center">
   <tr>
-    <td>
-      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="60">
+    <td align="center" width="33%">
+      <a href="https://patelbrostech.com" target="_blank">
+        <img src="https://img.shields.io/badge/🏠-PATEL_BROS_TECH-2D9C7A?style=for-the-badge&logo=google-chrome&logoColor=white" width="250">
+        <br>
+        <b>patelbrostech.com</b>
+      </a>
+      <br>
+      <sub>⭐ Main Company Website</sub>
+      <br>
+      <sub>🎯 Primary Domain</sub>
     </td>
-    <td>
-      <b>Patel Bros Tech</b> is a premier web development agency delivering enterprise-grade solutions. We combine cutting-edge technology with creative design to build digital experiences that drive business growth.
+    <td align="center" width="33%">
+      <a href="https://asrarperfume.com" target="_blank">
+        <img src="https://img.shields.io/badge/🌸-ASRAR_PERFUME-9C27B0?style=for-the-badge&logo=shopify&logoColor=white" width="250">
+        <br>
+        <b>asrarperfume.com</b>
+      </a>
+      <br>
+      <sub>🛒 Premium E-commerce Store</sub>
+      <br>
+      <sub>💳 Payment Gateway Integrated</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://faizal.patelbrostech.com" target="_blank">
+        <img src="https://img.shields.io/badge/👤-FAIZAL_SUBDOMAIN-2196F3?style=for-the-badge&logo=react&logoColor=white" width="250">
+        <br>
+        <b>faizal.patelbrostech.com</b>
+      </a>
+      <br>
+      <sub>📁 Portfolio Subdomain</sub>
+      <br>
+      <sub>⚡ React Based</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://hkfiresafety.in" target="_blank">
+        <img src="https://img.shields.io/badge/🔥-HK_FIRE_SAFETY-FF5722?style=for-the-badge&logo=firefox&logoColor=white" width="250">
+        <br>
+        <b>hkfiresafety.in</b>
+      </a>
+      <br>
+      <sub>🧯 Safety Equipment</sub>
+      <br>
+      <sub>🚒 Emergency Services</sub>
+    </td>
+    <td align="center">
+      <a href="https://kadvaexporters.co" target="_blank">
+        <img src="https://img.shields.io/badge/📦-KADVA_EXPORTERS-4CAF50?style=for-the-badge&logo=google-earth&logoColor=white" width="250">
+        <br>
+        <b>kadvaexporters.co</b>
+      </a>
+      <br>
+      <sub>🌍 International Exporters</sub>
+      <br>
+      <sub>✈️ Global Shipping</sub>
+    </td>
+    <td align="center">
+      <a href="https://liftset.in" target="_blank">
+        <img src="https://img.shields.io/badge/⬆️-LIFTSET-607D8B?style=for-the-badge&logo=elevator&logoColor=white" width="250">
+        <br>
+        <b>liftset.in</b>
+      </a>
+      <br>
+      <sub>🛗 Elevator Solutions</sub>
+      <br>
+      <sub>🏢 Modern Lifts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://rewaconstruction.in" target="_blank">
+        <img src="https://img.shields.io/badge/🏗️-REWA_CONSTRUCTION-795548?style=for-the-badge&logo=material-ui&logoColor=white" width="250">
+        <br>
+        <b>rewaconstruction.in</b>
+      </a>
+      <br>
+      <sub>🏠 Construction Services</sub>
+      <br>
+      <sub>🔨 Renovation Experts</sub>
+    </td>
+    <td align="center" colspan="2">
+      <a href="#" target="_blank">
+        <img src="https://img.shields.io/badge/📊-GOOGLE_BUSINESS_PROFILE-4285F4?style=for-the-badge&logo=google&logoColor=white" width="250">
+        <br>
+        <b>Google Business Profile Service</b>
+      </a>
+      <br>
+      <sub>📍 Local SEO | Maps Optimization</sub>
+      <br>
+      <sub>⭐ 50+ Client Profiles Created</sub>
     </td>
   </tr>
 </table>
 
-### 🎯 Our Core Services
+---
 
-| Service | Technology Stack | Deliverables |
-|---------|-----------------|---------------|
-| 🌐 **Websites** | HTML5, CSS3, JS, React, PHP | Responsive, SEO-optimized, Fast-loading |
-| 🛒 **E-commerce** | WooCommerce, Shopify, Custom Carts | Payment gateways, Inventory management |
-| 📢 **Landing Pages** | Tailwind, GSAP, Bootstrap | High-conversion, A/B tested |
-| 📊 **Google Profile** | GBP API, Schema Markup | Local SEO, Maps integration |
+## 🎯 Project Showcase with Live Demo
+
+<div align="center">
+  <table>
+    <tr>
+      <th width="5%">#</th>
+      <th width="25%">Project</th>
+      <th width="15%">Type</th>
+      <th width="15%">Tech Stack</th>
+      <th width="20%">Quick Link</th>
+    </tr>
+    <tr>
+      <td>1️⃣</td>
+      <td><b>Patel Bros Tech</b></td>
+      <td>Company Website</td>
+      <td>React + Node.js</td>
+      <td><a href="https://patelbrostech.com" target="_blank"><img src="https://img.shields.io/badge/🌐-VISIT_SITE-2D9C7A?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>2️⃣</td>
+      <td><b>Asrar Perfume</b></td>
+      <td>E-commerce Store</td>
+      <td>WooCommerce + Stripe</td>
+      <td><a href="https://asrarperfume.com" target="_blank"><img src="https://img.shields.io/badge/🛒-SHOP_NOW-9C27B0?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>3️⃣</td>
+      <td><b>Faizal Subdomain</b></td>
+      <td>Portfolio Site</td>
+      <td>HTML5 + Tailwind</td>
+      <td><a href="https://faizal.patelbrostech.com" target="_blank"><img src="https://img.shields.io/badge/👤-VIEW_PORTFOLIO-2196F3?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>4️⃣</td>
+      <td><b>HK Fire Safety</b></td>
+      <td>Business Site</td>
+      <td>PHP + Bootstrap</td>
+      <td><a href="https://hkfiresafety.in" target="_blank"><img src="https://img.shields.io/badge/🔥-LEARN_MORE-FF5722?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>5️⃣</td>
+      <td><b>Kadva Exporters</b></td>
+      <td>Export Business</td>
+      <td>WordPress + Elementor</td>
+      <td><a href="https://kadvaexporters.co" target="_blank"><img src="https://img.shields.io/badge/📦-EXPLORE-4CAF50?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>6️⃣</td>
+      <td><b>LiftSet</b></td>
+      <td>Niche Business</td>
+      <td>Next.js + MongoDB</td>
+      <td><a href="https://liftset.in" target="_blank"><img src="https://img.shields.io/badge/⬆️-EXPLORE-607D8B?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>7️⃣</td>
+      <td><b>ReWa Construction</b></td>
+      <td>Construction Site</td>
+      <td>Vue.js + Laravel</td>
+      <td><a href="https://rewaconstruction.in" target="_blank"><img src="https://img.shields.io/badge/🏗️-VIEW_PROJECT-795548?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>8️⃣</td>
+      <td><b>Google Business Profile</b></td>
+      <td>SEO Service</td>
+      <td>GBP API + Schema</td>
+      <td><a href="#"><img src="https://img.shields.io/badge/📊-CONTACT_US-4285F4?style=flat-square"></a></td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## 🖼️ Project Gallery (Click to Open)
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://patelbrostech.com" target="_blank">
+          <img src="https://via.placeholder.com/200x120/2D9C7A/white?text=Patel+Bros+Tech" width="180">
+          <br>
+          <b>Patel Bros Tech</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://asrarperfume.com" target="_blank">
+          <img src="https://via.placeholder.com/200x120/9C27B0/white?text=Asrar+Perfume" width="180">
+          <br>
+          <b>Asrar Perfume</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://hkfiresafety.in" target="_blank">
+          <img src="https://via.placeholder.com/200x120/FF5722/white?text=HK+Fire+Safety" width="180">
+          <br>
+          <b>HK Fire Safety</b>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://kadvaexporters.co" target="_blank">
+          <img src="https://via.placeholder.com/200x120/4CAF50/white?text=Kadva+Exporters" width="180">
+          <br>
+          <b>Kadva Exporters</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://liftset.in" target="_blank">
+          <img src="https://via.placeholder.com/200x120/607D8B/white?text=LiftSet" width="180">
+          <br>
+          <b>LiftSet</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://rewaconstruction.in" target="_blank">
+          <img src="https://via.placeholder.com/200x120/795548/white?text=ReWa+Construction" width="180">
+          <br>
+          <b>ReWa Construction</b>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -71,163 +279,38 @@
   <img src="https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white">
 </p>
 
-### 🛠️ Tools & Others
+---
+
+## 📈 GitHub Analytics
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,xd,ps,ai,pr,postman,linux" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&count_private=true&include_all_commits=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&langs_count=8"/>
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+## 🤝 Let's Connect
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=patelbrostech&show_icons=true&theme=radical&count_private=true&include_all_commits=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patelbrostech&layout=compact&theme=radical&langs_count=8"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=patelbrostech&theme=radical" />
-</p>
-
----
-
-## 🏆 8 Premium Projects Delivered
-
-<table align="center">
-  <tr>
-    <th>#</th>
-    <th>Project</th>
-    <th>Type</th>
-    <th>Tech Stack</th>
-    <th>Status</th>
-  </tr>
-  <tr>
-    <td>1️⃣</td>
-    <td><b>Patel Bros Tech</b><br><code>patelbrostech.com</code></td>
-    <td>Company Website</td>
-    <td>React + Node.js</td>
-    <td><img src="https://img.shields.io/badge/ONLINE-00C853?style=flat-square"></td>
-  </tr>
-  <tr>
-    <td>2️⃣</td>
-    <td><b>Asrar Perfume</b><br><code>asrarperfume.com</code></td>
-    <td>E-commerce Store</td>
-    <td>WooCommerce + Stripe</td>
-    <td><img src="https://img.shields.io/badge/ONLINE-00C853?style=flat-square"></td>
-  </tr>
-  <tr>
-    <td>3️⃣</td>
-    <td><b>Patel Bros Subdomain</b><br><code>faizal.patelbrostech.com</code></td>
-    <td>Portfolio Site</td>
-    <td>HTML5 + Tailwind</td>
-    <td><img src="https://img.shields.io/badge/ONLINE-00C853?style=flat-square"></td>
-  </tr>
-  <tr>
-    <td>4️⃣</td>
-    <td><b>HK Fire Safety</b><br><code>hkfiresafety.in</code></td>
-    <td>Business Website</td>
-    <td>PHP + Bootstrap</td>
-    <td><img src="https://img.shields.io/badge/ONLINE-00C853?style=flat-square"></td>
-  </tr>
-  <tr>
-    <td>5️⃣</td>
-    <td><b>Kadva Exporters</b><br><code>kadvaexporters.co</code></td>
-    <td>Export Business</td>
-    <td>WordPress + Elementor</td>
-    <td><img src="https://img.shields.io/badge/ONLINE-00C853?style=flat-square"></td>
-  </tr>
-  <tr>
-    <td>6️⃣</td>
-    <td><b>LiftSet</b><br><code>liftset.in</code></td>
-    <td>Niche Business</td>
-    <td>Next.js + MongoDB</td>
-    <td><img src="https://img.shields.io/badge/ONLINE-00C853?style=flat-square"></td>
-  </tr>
-  <tr>
-    <td>7️⃣</td>
-    <td><b>ReWa Construction</b><br><code>rewaconstruction.in</code></td>
-    <td>Construction Site</td>
-    <td>Vue.js + Laravel</td>
-    <td><img src="https://img.shields.io/badge/ONLINE-00C853?style=flat-square"></td>
-  </tr>
-  <tr>
-    <td>8️⃣</td>
-    <td><b>Google Business Profiles</b></td>
-    <td>Local SEO Service</td>
-    <td>GBP API + Schema</td>
-    <td><img src="https://img.shields.io/badge/ACTIVE-2196F3?style=flat-square"></td>
-  </tr>
-</table>
-
----
-
-## 🌟 Featured Project Showcase
-
-<details>
-<summary><b>📱 Asrar Perfume - Premium E-commerce</b></summary>
-<br>
-<img src="https://via.placeholder.com/800x400/2D9C7A/white?text=Asrar+Perfume+Store" width="100%">
-<br><br>
-✅ Custom WooCommerce theme<br>
-✅ Razorpay + Stripe integration<br>
-✅ SMS order notifications<br>
-✅ Advanced product filtering<br>
-✅ Mobile responsive design
-</details>
-
-<details>
-<summary><b>🏗️ ReWa Construction - Landing Page</b></summary>
-<br>
-✅ GSAP animations<br>
-✅ Project gallery with lightbox<br>
-✅ Quote request form<br>
-✅ Google Maps integration<br>
-✅ 98% PageSpeed score
-</details>
-
----
-
-## 📈 Coding Activity
-
-<p align="center">
-  <img src="https://wakatime.com/share/@patelbrostech/abc123def456.png" width="500">
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=patelbrostech&theme=radical&no-frame=true&row=2&column=4">
-</p>
-
----
-
-## 🤝 Let's Connect & Work Together
-
-<p align="center">
-  <a href="https://patelbrostech.com">
+  <a href="https://patelbrostech.com" target="_blank">
     <img src="https://img.shields.io/badge/Website-2D9C7A?style=for-the-badge&logo=google-chrome&logoColor=white">
   </a>
   <a href="mailto:contact@patelbrostech.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="https://linkedin.com/in/patelbrostech">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://github.com/patelbrostech">
+  <a href="https://github.com/YOUR_USERNAME" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="https://instagram.com/patelbrostech">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
 </p>
 
 ---
 
-## 🎯 Current Focus
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</div>
 
-```javascript
-const patelBrosTech = {
-  currentlyWorking: "E-commerce Platform for Fashion Brand",
-  learning: ["Next.js 14", "Three.js", "TypeScript"],
-  lookingToCollaborate: "Open Source Projects",
-  askMeAbout: "Web Development, E-commerce, Hosting",
-  motto: "Your Hosting, Our Responsibility | Your Vision, Our Code"
-};
+<p align="center">
+  <b>© 2026 Patel Bros Tech | All Rights Reserved</b><br>
+  <i>Your Hosting, Our Responsibility. Your Business, Our Code.</i>
+</p>
