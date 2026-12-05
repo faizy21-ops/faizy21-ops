@@ -17,17 +17,6 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <a href="https://hkfiresafety.in" target="_blank">
-        <img src="https://img.shields.io/badge/-HK_FIRE_SAFETY-FF5722?style=for-the-badge&logo=firefox&logoColor=white" width="250">
-        <br>
-        <b>hkfiresafety.in</b>
-      </a>
-      <br>
-      <sub>Safety Equipment</sub>
-      <br>
-      <sub>Emergency Services</sub>
-    </td>
-    <td align="center" width="33%">
       <a href="https://kadvaexporters.co" target="_blank">
         <img src="https://img.shields.io/badge/-KADVA_EXPORTERS-4CAF50?style=for-the-badge&logo=google-earth&logoColor=white" width="250">
         <br>
@@ -39,6 +28,30 @@
       <sub>Global Shipping</sub>
     </td>
     <td align="center" width="33%">
+      <a href="https://dauvaenterprise.com" target="_blank">
+        <img src="https://img.shields.io/badge/-DAUVA_ENTERPRISE-FF9800?style=for-the-badge&logo=business&logoColor=white" width="250">
+        <br>
+        <b>dauvaenterprise.com</b>
+      </a>
+      <br>
+      <sub>Enterprise Solutions</sub>
+      <br>
+      <sub>Business Services</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://hkfiresafety.in" target="_blank">
+        <img src="https://img.shields.io/badge/-HK_FIRE_SAFETY-FF5722?style=for-the-badge&logo=firefox&logoColor=white" width="250">
+        <br>
+        <b>hkfiresafety.in</b>
+      </a>
+      <br>
+      <sub>Safety Equipment</sub>
+      <br>
+      <sub>Emergency Services</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <a href="https://liftset.in" target="_blank">
         <img src="https://img.shields.io/badge/-LIFTSET-607D8B?style=for-the-badge&logo=elevator&logoColor=white" width="250">
         <br>
@@ -49,8 +62,6 @@
       <br>
       <sub>Modern Lifts</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://rewaconstruction.in" target="_blank">
         <img src="https://img.shields.io/badge/-REWA_CONSTRUCTION-795548?style=for-the-badge&logo=material-ui&logoColor=white" width="250">
@@ -62,7 +73,7 @@
       <br>
       <sub>Renovation Experts</sub>
     </td>
-    <td align="center" colspan="2">
+    <td align="center">
       <a href="#" target="_blank">
         <img src="https://img.shields.io/badge/-GOOGLE_BUSINESS_PROFILE-4285F4?style=for-the-badge&logo=google&logoColor=white" width="250">
         <br>
@@ -91,34 +102,41 @@
     </tr>
     <tr>
       <td>1</td>
-      <td><b>HK Fire Safety</b></td>
-      <td>Business Site</td>
-      <td>PHP + Bootstrap</td>
-      <td><a href="https://hkfiresafety.in" target="_blank"><img src="https://img.shields.io/badge/-LEARN_MORE-FF5722?style=flat-square"></a></td>
-    </tr>
-    <tr>
-      <td>2</td>
       <td><b>Kadva Exporters</b></td>
       <td>Export Business</td>
       <td>WordPress + Elementor</td>
       <td><a href="https://kadvaexporters.co" target="_blank"><img src="https://img.shields.io/badge/-EXPLORE-4CAF50?style=flat-square"></a></td>
     </tr>
     <tr>
+      <td>2</td>
+      <td><b>Dauva Enterprise</b></td>
+      <td>Business Site</td>
+      <td>React + Node.js</td>
+      <td><a href="https://dauvaenterprise.com" target="_blank"><img src="https://img.shields.io/badge/-EXPLORE-FF9800?style=flat-square"></a></td>
+    </tr>
+    <tr>
       <td>3</td>
+      <td><b>HK Fire Safety</b></td>
+      <td>Business Site</td>
+      <td>PHP + Bootstrap</td>
+      <td><a href="https://hkfiresafety.in" target="_blank"><img src="https://img.shields.io/badge/-LEARN_MORE-FF5722?style=flat-square"></a></td>
+    </tr>
+    <tr>
+      <td>4</td>
       <td><b>LiftSet</b></td>
       <td>Niche Business</td>
       <td>Next.js + MongoDB</td>
       <td><a href="https://liftset.in" target="_blank"><img src="https://img.shields.io/badge/-EXPLORE-607D8B?style=flat-square"></a></td>
     </tr>
     <tr>
-      <td>4</td>
+      <td>5</td>
       <td><b>ReWa Construction</b></td>
       <td>Construction Site</td>
       <td>Vue.js + Laravel</td>
       <td><a href="https://rewaconstruction.in" target="_blank"><img src="https://img.shields.io/badge/-VIEW_PROJECT-795548?style=flat-square"></a></td>
     </tr>
     <tr>
-      <td>5</td>
+      <td>6</td>
       <td><b>Google Business Profile</b></td>
       <td>SEO Service</td>
       <td>GBP API + Schema</td>
@@ -135,13 +153,6 @@
   <table>
     <tr>
       <td align="center">
-        <a href="https://hkfiresafety.in" target="_blank">
-          <img src="https://via.placeholder.com/200x120/FF5722/white?text=HK+Fire+Safety" width="180">
-          <br>
-          <b>HK Fire Safety</b>
-        </a>
-      </td>
-      <td align="center">
         <a href="https://kadvaexporters.co" target="_blank">
           <img src="https://via.placeholder.com/200x120/4CAF50/white?text=Kadva+Exporters" width="180">
           <br>
@@ -149,20 +160,37 @@
         </a>
       </td>
       <td align="center">
+        <a href="https://dauvaenterprise.com" target="_blank">
+          <img src="https://via.placeholder.com/200x120/FF9800/white?text=Dauva+Enterprise" width="180">
+          <br>
+          <b>Dauva Enterprise</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://hkfiresafety.in" target="_blank">
+          <img src="https://via.placeholder.com/200x120/FF5722/white?text=HK+Fire+Safety" width="180">
+          <br>
+          <b>HK Fire Safety</b>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
         <a href="https://liftset.in" target="_blank">
           <img src="https://via.placeholder.com/200x120/607D8B/white?text=LiftSet" width="180">
           <br>
           <b>LiftSet</b>
         </a>
       </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="3">
+      <td align="center">
         <a href="https://rewaconstruction.in" target="_blank">
           <img src="https://via.placeholder.com/200x120/795548/white?text=ReWa+Construction" width="180">
           <br>
           <b>ReWa Construction</b>
         </a>
+      </td>
+      <td align="center">
+        <!-- Empty spot in the gallery grid for spacing -->
       </td>
     </tr>
   </table>
